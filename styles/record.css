@@ -1,0 +1,443 @@
+body {
+  min-height: 100vh;
+  width: auto;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  /* Optimized Gradient for smoother background */
+  background: linear-gradient(180deg, #ffffff 19%, #9FB4ED 100%);
+}
+
+/* Base Headings */
+h2, h4 {
+  color: #7489c5;
+  margin: 0 0 20px 0;
+}
+
+
+
+h4 {
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 2px solid #7489c5;
+  padding-bottom: 8px;
+}
+
+/* Global Transitions for Interactive Elements */
+.btn, .menu li, .menu li a {
+  transition: all 0.2s ease-in-out;
+}
+
+/* =========================================================================
+   2. SIDEBAR NAVIGATION
+   ========================================================================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100%;
+  background: #7489c5;
+  color: #fff;
+  padding: 20px 0;
+}
+/* NEW - MORE SPECIFIC */
+.sidebar span:not(svg) {
+  color: white;
+}
+
+.menu li a:hover,
+.menu li.active a {
+  background: #d1d5e8; /* Darker gray-blue */
+  color: #7489c5; /* Darker blue text */
+}
+
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #fff; /* Ensure sidebar title is white */
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+
+/* =========================================================================
+   3. MAIN CONTENT & HEADER
+   ========================================================================= */
+
+.content {
+  margin-left: 220px;
+  padding: 20px 40px;
+}
+
+.header, .top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#Title {
+  font-size: 2.5rem;
+  color: white;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: bold;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.top-bar {
+  margin-bottom: 15px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input, #filter {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+  color: #333;
+}
+
+.search-box input {
+  padding-right: 30px; /* Space for a possible icon */
+  border-radius: 20px;
+}
+
+.logout {
+  text-decoration: none;
+  color: #7489c5;
+  font-size: 14px;
+}
+
+/* =========================================================================
+   4. BUTTONS & CARDS
+   ========================================================================= */
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background: #7489c5;
+  color: #fff;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid #7489c5;
+  color: #7489c5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #7489c5;
+  margin-bottom: 15px;
+}
+
+/* =========================================================================
+   5. FORMS
+   ========================================================================= */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7489c5;
+  margin-bottom: 2px;
+}
+
+/* Combined styling for all input/select/textarea elements */
+.form-field input,
+.form-field select,
+.medical-files-section textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 6px;
+  font-family: inherit; /* Use body font family */
+  font-size: 14px;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.medical-files-section textarea:focus {
+  outline: none;
+  border-color: #7489c5;
+  background-color: #fff;
+}
+
+.form-field input::placeholder {
+  color: #999;
+}
+
+/* Select-Specific Styling */
+.form-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23333' d='M1.41 0L6 4.59L10.59 0L12 1.41l-6 6l-6-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  padding-right: 35px;
+}
+
+/* Select Color Handling */
+.form-field select option[value=""],
+.form-field select:invalid {
+  color: #999; /* Placeholder/initial state color */
+}
+
+.form-field select:valid {
+  color: #333; /* Selected value color */
+}
+
+/* Textarea specific styling */
+.medical-files-section textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* =========================================================================
+   6. TABLES
+   ========================================================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.hd  {
+  background: #7489c5;
+  color: #fff;
+}
+
+td img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =========================================================================
+   7. FILE UPLOAD & SPECIAL SECTIONS
+   ========================================================================= */
+
+.upload-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.upload-section button {
+  align-self: center;
+}
+
+.upload-section img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+  object-fit: cover;
+}
+
+#uploadInput {
+  display: none;
+}
+
+.medical-files-section, .viewmedicalfiles {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+.viewmedicalfiles {
+  margin-top: 1rem;
+}
+
+
+#medicalFilesList {
+  display: flex;
+  flex-direction: column;
+}
+
+.medical-file-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.file-thumbnail {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.pdf-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pdf-frame {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+
+/* Dropify Overrides (Less !important where possible) */
+.dropify-wrapper {
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  width: 100%; /* Default to full width of container */
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.dropify-wrapper:hover {
+  border-color: #7489c5;
+  background: #f0f7ff;
+}
+
+.dropify-wrapper .dropify-message {
+  color: #666;
+  font-size: 14px;
+}
+
+.dropify-wrapper .dropify-message .file-icon {
+  color: #7489c5;
+}
+
+
+
+/* =========================================================================
+   8. ALERT NOTIFICATION
+   ========================================================================= */
+
+.alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  transition: opacity 0.5s ease;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.alert-success {
+  background-color: #7489c5;
+}
+
+.alert-error {
+  background-color: #dc3545;
+}
+
+/* =========================================================================
+   9. RESPONSIVE DESIGN
+   ========================================================================= */
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+  }
+
+  .content {
+    margin-left: 180px;
+    padding: 15px 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr; /* Stack columns on small screens */
+  }
+
+  .top-bar {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
